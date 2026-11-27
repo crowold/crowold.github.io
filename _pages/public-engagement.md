@@ -19,6 +19,15 @@ redirect_from:
   <li><span class="when">2023</span><span><a href="/posts/2023/01/blogpost_jep/">Missing data in the SHARE Job Episodes Panel: A potential cause and solution</a>. Blogpost (English).</span></li>
 </ul>
 
+## Berichte für Politik und Praxis
+
+<ul class="engagement-list">
+  <li><span class="when">2022</span><span><a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Zeitschriften/DRV_Hefte_deutsch/2022/inhaltszusammenfassung_heft_2.pdf?__blob=publicationFile&v=4">Der Zusammenhang von Familien- und Arbeitsbiografien und Rentensystemen mit dem Gender-Pension-Gap – geschlechtsspezifische Rentenlücken in Europa aus der Lebensverlaufsperspektive</a>. <em>Deutsche Rentenversicherung</em>, 2/2022.</span></li>
+  <li><span class="when">2019</span><span>Mit Anna Hammerschmid: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.630610.de/dwr-19-25-1.pdf">Gender pension gaps in Europe are more explicitly associated with labor markets than with pension systems</a>. <em>DIW Weekly Report</em> 25/2019.<span class="de-version">↳ Deutsche Fassung: <a href="https://www.diw.de/de/diw_01.c.630531.de/publikationen/wochenberichte/2019_25_1/gender_pension_gaps_in_europa_haengen_eindeutiger_mit_arbeitsmaerkten_als_mit_rentensystemen_zusammen.html">„Gender Pension Gaps in Europa hängen eindeutiger mit Arbeitsmärkten als mit Rentensystemen zusammen“</a>, <em>DIW Wochenbericht</em> 25/2019.</span></span></li>
+  <li><span class="when">2019</span><span>Mit Anna Hammerschmid: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.620441.de/dwr-19-16-3.pdf">Gender pension gaps – a problem in many European countries</a>. <em>DIW Weekly Report</em> 18/2019.<span class="de-version">↳ Deutsche Fassung: <a href="https://www.diw.de/de/diw_01.c.620380.de/publikationen/wochenberichte/2019_18_3/stabiles_und_soziales_europa__fiskalregeln__stabilisierungsf___regeln__gender_quote__gender_pension_gaps__bildung__berichte.html">„Gender Pension Gaps sind in vielen europäischen Ländern ein Problem“</a>, <em>DIW Wochenbericht</em> 18/2019.</span></span></li>
+  <li><span class="when">2017</span><span>Mit Peter Haan und Anna Hammerschmid: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.567701.de/diw_econ_bull_2017-43-3.pdf">Gender gaps in pensions and health: Germany, France, and Denmark</a>. <em>DIW Economic Bulletin</em> 43/2017.<span class="de-version">↳ Deutsche Fassung: <a href="https://www.diw.de/de/diw_01.c.567570.de/publikationen/wochenberichte/2017_43_4/geschlechtsspezifische_renten-_und_gesundheitsunterschiede_in_deutschland__frankreich_und_daenemark.html">„Geschlechtsspezifische Renten- und Gesundheitsunterschiede in Deutschland, Frankreich und Dänemark“</a>, <em>DIW Wochenbericht</em> 43/2017.</span></span></li>
+</ul>
+
 ## Gastbeiträge und Medien
 
 <ul class="engagement-list">
@@ -35,12 +44,3 @@ redirect_from:
   </video>
   <p class="video-caption">Video zur Verleihung des <a href="https://www.fna-rv.de/DE/Inhalt/02_Foerderungen/02-3_Der_FNA-Forschungspreis/Preistraegerinnen-Preistraeger/Einzelvorstellung/2025_Rowold">FNA-Forschungspreises 2025</a> der Deutschen Rentenversicherung.</p>
 </div>
-
-## Berichte für Politik und Praxis
-
-<ul class="engagement-list">
-  <li><span class="when">2022</span><span><a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Zeitschriften/DRV_Hefte_deutsch/2022/inhaltszusammenfassung_heft_2.pdf?__blob=publicationFile&v=4">Der Zusammenhang von Familien- und Arbeitsbiografien und Rentensystemen mit dem Gender-Pension-Gap – geschlechtsspezifische Rentenlücken in Europa aus der Lebensverlaufsperspektive</a>. <em>Deutsche Rentenversicherung</em>, 2/2022.</span></li>
-  <li><span class="when">2019</span><span>Mit Anna Hammerschmid: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.630610.de/dwr-19-25-1.pdf">Gender pension gaps in Europe are more explicitly associated with labor markets than with pension systems</a>. <em>DIW Weekly Report</em> 25/2019. Deutsche Fassung: <a href="https://www.diw.de/de/diw_01.c.630531.de/publikationen/wochenberichte/2019_25_1/gender_pension_gaps_in_europa_haengen_eindeutiger_mit_arbeitsmaerkten_als_mit_rentensystemen_zusammen.html">„Gender Pension Gaps in Europa hängen eindeutiger mit Arbeitsmärkten als mit Rentensystemen zusammen“</a>, <em>DIW Wochenbericht</em> 25/2019.</span></li>
-  <li><span class="when">2019</span><span>Mit Anna Hammerschmid: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.620441.de/dwr-19-16-3.pdf">Gender pension gaps – a problem in many European countries</a>. <em>DIW Weekly Report</em> 18/2019. Deutsche Fassung: <a href="https://www.diw.de/de/diw_01.c.620380.de/publikationen/wochenberichte/2019_18_3/stabiles_und_soziales_europa__fiskalregeln__stabilisierungsf___regeln__gender_quote__gender_pension_gaps__bildung__berichte.html">„Gender Pension Gaps sind in vielen europäischen Ländern ein Problem“</a>, <em>DIW Wochenbericht</em> 18/2019.</span></li>
-  <li><span class="when">2017</span><span>Mit Peter Haan und Anna Hammerschmid: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.567701.de/diw_econ_bull_2017-43-3.pdf">Gender gaps in pensions and health: Germany, France, and Denmark</a>. <em>DIW Economic Bulletin</em> 43/2017. Deutsche Fassung: <a href="https://www.diw.de/de/diw_01.c.567570.de/publikationen/wochenberichte/2017_43_4/geschlechtsspezifische_renten-_und_gesundheitsunterschiede_in_deutschland__frankreich_und_daenemark.html">„Geschlechtsspezifische Renten- und Gesundheitsunterschiede in Deutschland, Frankreich und Dänemark“</a>, <em>DIW Wochenbericht</em> 43/2017.</span></li>
-</ul>

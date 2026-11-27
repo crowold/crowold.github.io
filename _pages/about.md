@@ -23,4 +23,4 @@ In my [dissertation](/projects/genderpensiongap/#dissertation) I studied the [Ge
 - Social demography
 - Quantitative methods, particularly decomposition and Sequence Analysis tools
 
-[Here](/projects/) you find my current research projects, [here](/publications/) a list of my publications with replication code and summaries, and under [Public Engagement](/public-engagement/) (mostly in German) media contributions, policy-oriented work and my award talk.
+[Here](/projects/) you find my current research projects, [here](/publications/) a list of my publications with replication code and summaries, and under [Public Engagement](/public-engagement/) (mostly in German) media contributions and policy-oriented work.
