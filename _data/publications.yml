@@ -26,6 +26,17 @@
 # ------------------------------------------------------------------
 
 peer_reviewed:
+  - id: jesp
+    authors: "Overweg, C., Rowold, C., & Fasang, A. E."
+    year: 2026
+    title: "Financial autonomy or financial security? Women’s work-family life courses and economic outcomes in West Germany and the Netherlands"
+    venue: "Journal of European Social Policy"
+    details: "Online first"
+    doi: "10.1177/09589287261513004"
+    code: "https://osf.io/drsn3/"
+    linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7535678495407022080/"
+    project: "/projects/genderpensiongap/#jesp"
+
   - id: ssr2026
     authors: "Rowold, C., Gädecke, M., & Van Winkle, Z."
     year: 2026
@@ -103,12 +114,6 @@ book_chapters:
     project: "/projects/familycomplexity/#springer2023"
 
 working_papers:
-  - id: jesp
-    authors: "Overweg, C., Rowold, C., & Fasang, A. E."
-    title: "Earning, deriving, or depending? Women’s life courses and pathways to financial security in later life in West Germany and the Netherlands"
-    status: "Conditionally accepted at Journal of European Social Policy"
-    project: "/projects/genderpensiongap/#jesp"
-
   - id: gwg
     authors: "Rowold, C., & Kapelle, N."
     title: "Decomposing the Gender Wealth Gap in late working age: A novel life course analysis of family and work characteristics in Western Germany"

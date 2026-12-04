@@ -45,6 +45,16 @@ The results reveal that, independently of the pension system and methods applied
 Published
 ======
 
+<div class="project-paper" id="jesp" markdown="1">
+
+### Financial autonomy or financial security? Women’s work-family life courses and economic outcomes in West Germany and the Netherlands
+
+*With Clara Overweg & Anette Eva Fasang* · *Journal of European Social Policy* (2026)
+
+{% include pub-links.html id="jesp" hide_project=true %}
+
+</div>
+
 <div class="project-paper" id="wes2026" markdown="1">
 
 ### Differences in Gender Pension Gaps in public and private pensions in West Germany: An analysis sensitive to interdependencies across the life course
@@ -90,17 +100,6 @@ The video link leads to a recorded presentation of the paper (from minute 55:45)
 > Processes that unfold over individuals’ life courses are often associated with inequalities later in life. The literature lacks methodological approaches to analyze inequalities in outcomes between groups, for example, between women and men, in a life-course-sensitive manner. We propose a combination of methods—of sequence analysis, which enables us to study the multidimensional complexity of life courses with Kitagawa–Oaxaca–Blinder decomposition. This approach allows us to distinguish the share of inequalities between groups that is due to group-specific life courses from the share that is due to group-specific returns to similar life courses. We illustrate the combination of the two methods by analyzing work–family life courses and gender pension gaps in Italy and Germany. Our contribution is to systematically compare possible core analytical choices when combining typologies derived using sequence analysis with the Kitagawa–Oaxaca–Blinder decomposition. For future applications, we propose a set of practical guidelines for sequence analysis–Kitagawa–Oaxaca–Blinder decomposition.
 
 {% include pub-links.html id="smr2025" hide_project=true %}
-
-</div>
-
-Under review
-======
-
-<div class="project-paper" id="jesp" markdown="1">
-
-### Earning, deriving, or depending? Women’s life courses and pathways to financial security in later life in West Germany and the Netherlands
-
-*With Clara Overweg & Anette Eva Fasang* · Conditionally accepted at *Journal of European Social Policy*
 
 </div>
 
