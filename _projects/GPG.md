@@ -51,6 +51,8 @@ Published
 
 *With Clara Overweg & Anette Eva Fasang* · *Journal of European Social Policy* (2026)
 
+> Population ageing and increasing family diversity raise concerns about women’s economic wellbeing in later life, as a growing share of women do not live with a breadwinning spouse. Women’s economic wellbeing is particularly jeopardised in conservative welfare states that limit women’s options to accrue independent pension entitlements. This study examines women’s work-family life courses and financial autonomy (independent pensions) versus financial security (household income) after age 65 in two conservative welfare states with distinct pension systems: West Germany, with a Bismarckian pension system, and the Netherlands, with a more universalistic Beveridge pension system. Using SHARELIFE data, we apply multichannel sequence and cluster analysis and regression methods to link work-family life course typologies of women born between 1930 and 1950 to individual pensions and household equivalence income after age 65. Findings show that typical work-family life courses in both countries are characterised by a strong care orientation and weak labour force attachment of married mothers. Women with care-oriented life courses receive substantially higher individual pensions in the Netherlands, giving Dutch women greater financial autonomy. By contrast, household income varies less systematically with women’s life courses and is higher for some West German women. West German women with care-oriented life courses thus enjoy greater or equal financial security but less financial autonomy than their Dutch counterparts.
+
 {% include pub-links.html id="jesp" hide_project=true %}
 
 </div>
